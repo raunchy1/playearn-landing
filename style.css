@@ -113,6 +113,15 @@ h2 { font-size: 1.45rem; font-weight: 850; margin-bottom: 16px; text-align: cent
 .locked-rank { font-weight: 900; color: var(--accent2); }
 .blur { filter: blur(4px); user-select: none; color: var(--muted); font-size: .92rem; }
 
+/* ---------- Surveys & guide ---------- */
+.survey-note {
+  background: var(--card2); border: 1px solid #33408a; border-radius: var(--radius);
+  padding: 18px; margin: 4px 0 20px;
+}
+.survey-note h3 { font-size: 1.02rem; margin-bottom: 6px; color: var(--green); }
+.survey-note p { color: var(--muted); font-size: .94rem; }
+.surveys .cta-note { margin-bottom: 4px; }
+
 /* ---------- FAQ ---------- */
 details {
   background: var(--card); border: 1px solid #26306b; border-radius: 12px;
