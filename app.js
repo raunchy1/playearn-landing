@@ -6,14 +6,35 @@
 //  - Survey button -> "Surveys & Gift Cards" (5n79rw) via its direct link,
 //    so the survey path shows only survey/email offers, no app installs.
 
-function openLocker() {
-  if (typeof og_load === 'function') {
-    og_load();
-  } else {
-    // Fallback if the locker script failed to load (e.g. ad blocker):
-    // send the visitor to the locker's direct link.
-    window.location.href = 'https://trkoffer.net/cl/i/9v2o1g';
+var lockerScriptLoaded = false;
+
+function loadLockerScript(done) {
+  if (lockerScriptLoaded || typeof og_load === 'function') {
+    lockerScriptLoaded = true;
+    done();
+    return;
   }
+  var s = document.createElement('script');
+  s.type = 'text/javascript';
+  s.id = 'ogjs';
+  s.src = 'https://trkoffer.net/cl/js/9v2o1g';
+  s.onload = function () { lockerScriptLoaded = true; done(); };
+  s.onerror = function () {
+    window.location.href = 'https://trkoffer.net/cl/i/9v2o1g';
+  };
+  document.body.appendChild(s);
+}
+
+function openLocker() {
+  // Load the locker script only on click: loading it at page load made the
+  // locker auto-trigger and redirect visitors before they saw the page.
+  loadLockerScript(function () {
+    if (typeof og_load === 'function') {
+      og_load();
+    } else {
+      window.location.href = 'https://trkoffer.net/cl/i/9v2o1g';
+    }
+  });
 }
 
 function openSurveyLocker() {
