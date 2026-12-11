@@ -41,6 +41,12 @@ function openSurveyLocker() {
   window.location.href = 'https://trkoffer.net/cl/i/5n79rw';
 }
 
+function openItalyLocker() {
+  // Italy locker "PlayEarn IT Apps" (5n79p6): only the six boosted IT
+  // offers (eBay, Enilive, HeyLight, Cleanfox iOS/Android, Audible paid sub).
+  window.location.href = 'https://trkoffer.net/cl/i/5n79p6';
+}
+
 function closeLocker() {
   var modal = document.getElementById('locker-modal');
   if (modal) {
@@ -57,6 +63,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
   var surveyBtn = document.getElementById('unlock-btn-4');
   if (surveyBtn) surveyBtn.addEventListener('click', openSurveyLocker);
+
+  var italyBtn = document.getElementById('unlock-btn-5');
+  if (italyBtn) italyBtn.addEventListener('click', openItalyLocker);
 
   var closeBtn = document.getElementById('locker-close');
   if (closeBtn) closeBtn.addEventListener('click', closeLocker);
