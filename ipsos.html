@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="it" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sondaggi retribuiti Ipsos iSay: iscriviti gratis | Play &amp; Earn Daily</title>
+<meta name="description" content="Ipsos iSay: rispondi a sondaggi online, accumula punti e convertili in buoni regalo. Iscrizione gratuita in 2 minuti, confermi l'email e inizi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.disclosure-bar{background:rgba(245,181,68,.12);border-bottom:1px solid rgba(245,181,68,.35);color:var(--foreground);font-size:13.5px;padding:12px 0}
+.big-cta{font-size:18px;padding:16px 32px}
+.consent-note{color:var(--faint);font-size:13px;margin-top:12px;max-width:640px}
+.consent-note a{color:var(--muted);text-decoration:underline}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+/* survey mock */
+.mock{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:24px;max-width:380px;width:100%;justify-self:end}
+@media(max-width:900px){.mock{justify-self:start}}
+.mock-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.mock-top .mono{color:var(--faint);font-size:12px}
+.mock-pts{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--gold);border:1px solid rgba(245,181,68,.45);border-radius:999px;padding:3px 10px}
+.mock-bar{height:6px;border-radius:3px;background:var(--card-2);border:1px solid var(--border);margin-bottom:20px;overflow:hidden}
+.mock-bar i{display:block;height:100%;width:60%;background:var(--gold)}
+.mock-q{font-weight:700;font-size:18px;line-height:1.35;margin-bottom:16px}
+.mock-opt{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--border);border-radius:12px;margin-bottom:10px;font-size:15px;color:var(--muted)}
+.mock-opt::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid var(--faint);flex:none}
+.mock-opt.on{border-color:rgba(245,181,68,.6);color:var(--foreground);background:rgba(245,181,68,.06)}
+.mock-opt.on::before{border-color:var(--gold);background:radial-gradient(circle,var(--gold) 45%,transparent 50%)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+@media(max-width:760px){.facts{grid-template-columns:1fr}}
+.fact h3{font-size:18px;font-weight:700;margin-bottom:6px}
+.fact p{color:var(--muted);font-size:15px}
+.honest{border-color:rgba(245,181,68,.35)}
+.honest ul{margin:12px 0 0 18px;color:var(--muted);font-size:15px}
+.honest li{margin-bottom:6px}
+.faq-item{margin-bottom:22px}
+.faq-item h3{font-size:18px;font-weight:700;margin-bottom:6px}
+.faq-item p{color:var(--muted);font-size:15.5px;line-height:1.65}
+footer.site-footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font-size:13.5px}
+footer.site-footer p{margin-bottom:8px}
+footer.site-footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="disclosure-bar">
+  <div class="container">Pubblicità · Link di affiliazione: se ti iscrivi dal mio link ricevo una commissione. A te non costa nulla.</div>
+</div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="it.html">Play &amp; Earn Daily</a>
+    <nav class="nav-links">
+      <a href="#come-funziona">Come funziona</a>
+      <a href="#premi">Premi</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="btn btn-primary btn-sm" type="button" data-open-locker>Iscriviti</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge badge-gold">Sondaggi online · Italia</span>
+        <h1>Dai la tua opinione.<br>Accumula punti.</h1>
+        <p class="lead">Ipsos iSay è il panel di sondaggi online di Ipsos, uno dei più grandi istituti di ricerca al mondo. Ti iscrivi gratis, confermi l'email e ricevi inviti a sondaggi. Ogni sondaggio completato ti dà punti, che puoi convertire in buoni regalo.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary big-cta" type="button" data-open-locker>Iscriviti gratis a Ipsos iSay →</button>
+        </div>
+        <p class="consent-note">Si apre la finestra del network partner con il link di iscrizione. Iscrizione gratuita, circa 2 minuti.</p>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mock-top"><span class="mono">Domanda 3 di 5</span><span class="mock-pts">+ punti</span></div>
+        <div class="mock-bar"><i></i></div>
+        <p class="mock-q">Quante volte a settimana fai la spesa online?</p>
+        <div class="mock-opt">Mai</div>
+        <div class="mock-opt on">1–2 volte</div>
+        <div class="mock-opt">3 o più volte</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="come-funziona" class="section">
+    <div class="container">
+      <h2>Come funziona</h2>
+      <p class="section-sub">Tre passaggi. Il primo lo fai adesso, gli altri dal telefono quando vuoi.</p>
+      <div class="grid-3">
+        <div class="card step-card">
+          <div class="step-num mono">01</div>
+          <h3>Tocca il pulsante</h3>
+          <p>Si apre la pagina di iscrizione a Ipsos iSay.</p>
+        </div>
+        <div class="card step-card">
+          <div class="step-num mono">02</div>
+          <h3>Iscriviti e conferma l'email</h3>
+          <p>Compili il modulo con i tuoi dati e clicchi il link che ti arriva per email. Senza conferma l'account non si attiva.</p>
+        </div>
+        <div class="card step-card">
+          <div class="step-num mono">03</div>
+          <h3>Rispondi e accumula punti</h3>
+          <p>Ricevi gli inviti ai sondaggi per email o nel tuo account. Ogni sondaggio completato aggiunge punti al saldo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="premi" class="section">
+    <div class="container narrow">
+      <h2>I punti e i premi</h2>
+      <p class="section-sub">Niente soldi promessi: punti, con regole scritte da Ipsos.</p>
+      <div class="facts" style="margin-top:0">
+        <div class="card fact"><h3>Punti per sondaggio</h3><p>Ogni invito indica quanti punti vale e quanto dura. Decidi tu se partecipare.</p></div>
+        <div class="card fact"><h3>Buoni e regali</h3><p>Raggiunta la soglia, converti i punti in buoni regalo o premi dal catalogo iSay.</p></div>
+        <div class="card fact"><h3>Gratis, sempre</h3><p>Iscrizione e partecipazione non costano nulla. Puoi cancellarti quando vuoi.</p></div>
+      </div>
+
+      <div class="card note-card honest">
+        <h3>Da sapere prima di iniziare</h3>
+        <ul>
+          <li>Non tutti i sondaggi sono per te: a volte Ipsos cerca un profilo diverso e il sondaggio si chiude dopo poche domande.</li>
+          <li>Il numero di inviti dipende dal tuo profilo: non c'è un guadagno fisso garantito.</li>
+          <li>Valore dei punti, soglie e premi disponibili sono decisi da Ipsos iSay e possono cambiare.</li>
+        </ul>
+      </div>
+
+      <div class="card note-card">
+        <h3>Pronto? Ci vogliono 2 minuti.</h3>
+        <p>Tocca il pulsante, compila il modulo e conferma l'email. Il primo invito arriva nel tuo account.</p>
+        <button class="btn btn-primary big-cta" type="button" data-open-locker>Iscriviti gratis a Ipsos iSay →</button>
+        <p class="consent-note">Toccando il pulsante accetti di aprire la finestra del network partner, che usa cookie di tracciamento per registrare l'iscrizione. Dettagli nella <a href="cookie-it.html">Cookie Policy</a> e nella <a href="privacy-it.html">Privacy Policy</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="container narrow">
+      <h2>Domande frequenti</h2>
+      <div class="faq-item"><h3>Costa qualcosa?</h3><p>No. L'iscrizione a Ipsos iSay è gratuita e lo resta: non ti viene chiesta nessuna carta.</p></div>
+      <div class="faq-item"><h3>Quanto tempo ci vuole?</h3><p>Circa 2 minuti per iscriverti e confermare l'email. Ogni sondaggio indica la sua durata prima di iniziare.</p></div>
+      <div class="faq-item"><h3>Come ricevo i premi?</h3><p>Accumuli punti nel tuo account iSay. Quando raggiungi la soglia minima li converti in buoni regalo o altri premi, secondo le regole e il catalogo di Ipsos iSay.</p></div>
+      <div class="faq-item"><h3>Perché devo confermare l'email?</h3><p>È il passaggio che attiva il tuo account. Se non trovi l'email, controlla nella cartella Spam o Promozioni.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-band">
+        <h2>La tua opinione vale punti.</h2>
+        <p class="section-sub">Iscrizione gratuita, 2 minuti, conferma email e sei dentro.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary big-cta" type="button" data-open-locker>Iscriviti gratis a Ipsos iSay →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Pubblicità: questa pagina contiene link di affiliazione. Play &amp; Earn Daily è un progetto indipendente, non affiliato a Ipsos né a Ipsos iSay. Marchi e nomi appartengono ai rispettivi proprietari.</p>
+    <p>Condizioni, punti e premi sono stabiliti da Ipsos iSay e possono cambiare senza preavviso: fanno fede le regole mostrate sul sito di Ipsos iSay al momento dell'iscrizione.</p>
+    <p><a href="privacy-it.html">Privacy Policy</a> · <a href="cookie-it.html">Cookie Policy</a> · <a href="it.html">Altre offerte</a></p>
+  </div>
+</footer>
+
+<script>
+// The partner window (and its tracking cookies) loads only after an explicit click.
+document.querySelectorAll('[data-open-locker]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    window.open('https://trkoffer.net/cl/i/5n79p6', '_blank', 'noopener');
+  });
+});
+</script>
+</body>
+</html>
