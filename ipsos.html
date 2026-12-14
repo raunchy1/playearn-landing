@@ -1,180 +1,833 @@
 <!DOCTYPE html>
-<html lang="it" class="dark">
+<html lang="it">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sondaggi retribuiti Ipsos iSay: iscriviti gratis | Play &amp; Earn Daily</title>
-<meta name="description" content="Ipsos iSay: rispondi a sondaggi online, accumula punti e convertili in buoni regalo. Iscrizione gratuita in 2 minuti, confermi l'email e inizi.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ipsos iSay Italia: sondaggi retribuiti e buoni regalo | Sondaggi Italia</title>
+<meta name="description" content="Come funziona Ipsos iSay Italia: iscrizione gratuita, sondaggi online, punti convertibili in buoni regalo Amazon.it, Zalando o PayPal. Nessun guadagno garantito.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#071B2D">
+<!-- Sostituisci https://playearn.websardegna.xyz/ipsos.html con l'indirizzo definitivo della pagina -->
+<link rel="canonical" href="https://playearn.websardegna.xyz/ipsos.html">
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Sondaggi Italia">
+<meta property="og:title" content="Ipsos iSay Italia: la tua opinione può diventare una ricompensa">
+<meta property="og:description" content="Iscrizione gratuita, sondaggi online e punti convertibili in buoni regalo o PayPal. Guida indipendente di Sondaggi Italia. #ADV">
+<meta property="og:url" content="https://playearn.websardegna.xyz/ipsos.html">
+<meta property="og:image" content="https://playearn.websardegna.xyz/og-ipsos.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Favicon placeholder (monogramma SVG inline, sostituibile) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23087F67'/%3E%3Cstop offset='1' stop-color='%2313A77C'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M9 11.5a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-5l-4 3v-3.2a3 3 0 0 1-2-2.8z' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='m13 14.6 2 2 4-4' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
 <style>
-.disclosure-bar{background:rgba(245,181,68,.12);border-bottom:1px solid rgba(245,181,68,.35);color:var(--foreground);font-size:13.5px;padding:12px 0}
-.big-cta{font-size:18px;padding:16px 32px}
-.consent-note{color:var(--faint);font-size:13px;margin-top:12px;max-width:640px}
-.consent-note a{color:var(--muted);text-decoration:underline}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}}
-/* survey mock */
-.mock{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:24px;max-width:380px;width:100%;justify-self:end}
-@media(max-width:900px){.mock{justify-self:start}}
-.mock-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
-.mock-top .mono{color:var(--faint);font-size:12px}
-.mock-pts{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--gold);border:1px solid rgba(245,181,68,.45);border-radius:999px;padding:3px 10px}
-.mock-bar{height:6px;border-radius:3px;background:var(--card-2);border:1px solid var(--border);margin-bottom:20px;overflow:hidden}
-.mock-bar i{display:block;height:100%;width:60%;background:var(--gold)}
-.mock-q{font-weight:700;font-size:18px;line-height:1.35;margin-bottom:16px}
-.mock-opt{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--border);border-radius:12px;margin-bottom:10px;font-size:15px;color:var(--muted)}
-.mock-opt::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid var(--faint);flex:none}
-.mock-opt.on{border-color:rgba(245,181,68,.6);color:var(--foreground);background:rgba(245,181,68,.06)}
-.mock-opt.on::before{border-color:var(--gold);background:radial-gradient(circle,var(--gold) 45%,transparent 50%)}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
-@media(max-width:760px){.facts{grid-template-columns:1fr}}
-.fact h3{font-size:18px;font-weight:700;margin-bottom:6px}
-.fact p{color:var(--muted);font-size:15px}
-.honest{border-color:rgba(245,181,68,.35)}
-.honest ul{margin:12px 0 0 18px;color:var(--muted);font-size:15px}
-.honest li{margin-bottom:6px}
-.faq-item{margin-bottom:22px}
-.faq-item h3{font-size:18px;font-weight:700;margin-bottom:6px}
-.faq-item p{color:var(--muted);font-size:15.5px;line-height:1.65}
-footer.site-footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font-size:13.5px}
-footer.site-footer p{margin-bottom:8px}
-footer.site-footer a{color:var(--muted)}
+:root{
+  --navy:#071B2D; --midnight:#0B2940; --emerald:#087F67; --emerald-2:#13A77C;
+  --mint:#DDF5EA; --off:#F5F8F7; --text:#172B3A; --muted:#4E6272; --muted-dark:#A9C1CF;
+  --line:#DCE6E2; --line-dark:rgba(169,193,207,.16);
+  --r-sm:10px; --r-md:16px; --r-lg:22px; --r-xl:28px;
+  --shadow:0 1px 2px rgba(7,27,45,.05),0 10px 28px -12px rgba(7,27,45,.16);
+  --shadow-lg:0 2px 4px rgba(7,27,45,.06),0 30px 60px -24px rgba(7,27,45,.35);
+  --f-head:'Manrope','Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --f-mono:'IBM Plex Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+  --pad:20px;
+  --sticky-h:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.6 var(--f-body);color:var(--text);background:var(--off);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  padding-bottom:calc(var(--sticky-h) + env(safe-area-inset-bottom))}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-head);margin:0;color:inherit;letter-spacing:-.02em}
+p{margin:0}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--emerald-2);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:var(--navy);padding:10px 14px;border-radius:10px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+
+/* ---------- icons ---------- */
+.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.i-sm{width:16px;height:16px}
+.ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--mint);color:var(--emerald);flex:none;
+  box-shadow:inset 0 0 0 1px rgba(8,127,103,.12)}
+
+/* ---------- shared bits ---------- */
+.eyebrow{font:600 12px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--emerald);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:18px;height:1px;background:currentColor;opacity:.6}
+.h2{font-weight:800;text-transform:uppercase;font-size:clamp(1.6rem,1.05rem + 2.4vw,2.6rem);line-height:1.08;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+.lead{color:var(--muted);font-size:1.05rem;margin-top:14px;max-width:60ch;text-wrap:pretty}
+.section{padding:76px 0}
+.section-head{margin-bottom:36px}
+.center{text-align:center}
+.center .lead{margin-left:auto;margin-right:auto}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:12px 24px;border-radius:14px;text-align:center;
+  font:800 15.5px/1.2 var(--f-head);letter-spacing:.045em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:0;
+  transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease}
+.btn .i{transition:transform .2s ease}
+.btn:hover .i{transform:translateX(3px)}
+.btn:active{transform:translateY(1px)}
+.btn-glow{background:var(--emerald-2);color:var(--navy);
+  box-shadow:0 14px 34px -12px rgba(19,167,124,.75),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-glow:hover{background:#19B887;transform:translateY(-1px)}
+.btn-primary{background:var(--emerald);color:#fff;box-shadow:0 12px 26px -12px rgba(8,127,103,.7),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn-primary:hover{background:#076E59;transform:translateY(-1px)}
+.btn-block{width:100%}
+
+.adv{display:inline-flex;align-items:center;font:500 11px/1 var(--f-mono);letter-spacing:.06em;padding:5px 8px;border-radius:6px;
+  border:1px solid var(--line);color:var(--muted);background:#fff;white-space:nowrap}
+.on-dark .adv{border-color:var(--line-dark);color:var(--muted-dark);background:rgba(255,255,255,.03)}
+
+.micro{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px;font-size:.875rem;color:var(--muted)}
+.micro .check{display:inline-flex;align-items:center;gap:6px}
+.micro .check .i{color:var(--emerald)}
+.on-dark .micro{color:var(--muted-dark)}
+.on-dark .micro .check .i{color:var(--emerald-2)}
+
+.cta-wrap{margin-top:36px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.cta-wrap .micro{justify-content:center}
+.cta-wrap .btn,.final .btn{width:100%;max-width:420px}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow)}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(60% 50% at 85% 18%,rgba(19,167,124,.24),transparent 70%),
+    radial-gradient(50% 45% at 0% 100%,rgba(8,127,103,.20),transparent 70%),
+    linear-gradient(180deg,var(--navy) 0%,var(--midnight) 100%)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background-image:linear-gradient(rgba(169,193,207,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(169,193,207,.07) 1px,transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(80% 70% at 70% 30%,#000 10%,transparent 75%);mask-image:radial-gradient(80% 70% at 70% 30%,#000 10%,transparent 75%)}
+.site-header{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:32px;height:32px}
+.brand-name{font:800 1.02rem/1.1 var(--f-head);letter-spacing:-.01em;white-space:nowrap}
+.pill .long{display:none}
+.brand-tag{display:none;font:500 11px/1.2 var(--f-mono);color:var(--muted-dark);letter-spacing:.04em}
+.pill{font:500 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted-dark);
+  border:1px solid var(--line-dark);border-radius:999px;padding:8px 11px;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.pill .i{width:14px;height:14px;color:var(--emerald-2)}
+
+.hero-grid{position:relative;z-index:1;display:grid;gap:44px;padding:10px 0 112px}
+.badge{display:inline-flex;align-items:center;gap:9px;font:600 11.5px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--mint);background:rgba(19,167,124,.12);border:1px solid rgba(19,167,124,.32);padding:8px 12px;border-radius:999px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--emerald-2);box-shadow:0 0 0 0 rgba(19,167,124,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(19,167,124,.55)}70%{box-shadow:0 0 0 8px rgba(19,167,124,0)}100%{box-shadow:0 0 0 0 rgba(19,167,124,0)}}
+.hero h1{font-weight:800;font-size:clamp(2rem,1.25rem + 3.5vw,3.85rem);line-height:1.04;letter-spacing:-.03em;margin-top:18px}
+.hero h1 .line{display:block}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#3DD6A3,var(--emerald-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{margin-top:16px;color:#C9D9E2;font-size:1.04rem;line-height:1.55;max-width:34rem}
+.hero-sub strong{color:#fff;font-weight:600}
+.hero-cta{margin-top:24px}
+.hero .micro{margin-top:12px}
+
+/* phone visual */
+.visual{position:relative;justify-self:center;width:100%;max-width:330px;padding-top:14px}
+.phone{position:relative;margin:0 auto;width:236px;border-radius:40px;padding:9px;
+  background:linear-gradient(155deg,#24475F 0%,#0E2638 55%,#0A1F30 100%);
+  box-shadow:0 0 0 1px rgba(169,193,207,.18),0 40px 80px -30px rgba(0,0,0,.7),0 0 90px -20px rgba(19,167,124,.35)}
+.screen{position:relative;border-radius:32px;background:var(--off);padding:40px 14px 16px;color:var(--text);overflow:hidden}
+.screen::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:72px;height:20px;border-radius:12px;background:#0A1F30}
+.app-top{display:flex;align-items:center;justify-content:space-between;font:600 10px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.bar{height:6px;border-radius:6px;background:#E3ECE8;margin-top:9px;overflow:hidden}
+.bar span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--emerald),var(--emerald-2))}
+.q-card{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 12px}
+.q-title{font:700 .92rem/1.3 var(--f-head);letter-spacing:-.01em}
+.opt{display:flex;align-items:center;gap:9px;margin-top:9px;padding:9px 10px;border:1px solid var(--line);border-radius:11px;font-size:.78rem;color:var(--text)}
+.opt i{width:14px;height:14px;border-radius:50%;border:1.6px solid #B9C9C2;flex:none;position:relative}
+.opt.sel{border-color:var(--emerald);background:#F0FAF5}
+.opt.sel i{border-color:var(--emerald)}
+.opt.sel i::after{content:"";position:absolute;inset:2.5px;border-radius:50%;background:var(--emerald)}
+.q-next{margin-top:12px;height:36px;border-radius:11px;background:var(--emerald);color:#fff;font:700 .78rem/36px var(--f-head);text-align:center;letter-spacing:.04em}
+
+.float{position:absolute;border-radius:16px;font-size:.78rem;animation:float 6s ease-in-out infinite}
+.f-points{right:-6px;top:-16px;width:158px;background:#fff;color:var(--text);padding:12px 13px;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.f-points .lbl{font:600 9.5px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.f-points .num{font:600 1.35rem/1 var(--f-mono);margin-top:8px;letter-spacing:-.02em}
+.f-points .num small{font-size:.72rem;color:var(--muted);font-weight:500}
+.f-points .bar{margin-top:9px;height:5px}
+.f-points .goal{margin-top:8px;font-size:.72rem;color:var(--muted);display:flex;align-items:center;gap:6px}
+.f-points .goal .i{width:13px;height:13px;color:var(--emerald)}
+.f-ok{left:-6px;bottom:58px;display:flex;align-items:center;gap:8px;padding:10px 13px;background:rgba(11,41,64,.92);
+  border:1px solid rgba(19,167,124,.35);color:#E6F4EE;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation-delay:-3s;
+  box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.f-ok .tick{width:22px;height:22px;border-radius:50%;background:var(--emerald-2);color:var(--navy);display:grid;place-items:center}
+.f-ok .tick .i{width:13px;height:13px;stroke-width:2.6}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.visual-note{margin-top:18px;text-align:center;font:500 10.5px/1.4 var(--f-mono);letter-spacing:.06em;color:#7F9BAD}
+
+/* ---------- TRUST STRIP ---------- */
+.trust{position:relative;z-index:3;margin-top:-64px}
+.trust-card{display:grid;gap:0;padding:6px 18px}
+.trust-item{display:flex;gap:14px;align-items:flex-start;padding:16px 0}
+.trust-item + .trust-item{border-top:1px solid var(--line)}
+.trust-item h3{font-size:1rem;font-weight:700;letter-spacing:-.01em}
+.trust-item p{font-size:.9rem;color:var(--muted);margin-top:2px}
+
+/* ---------- STEPS ---------- */
+.steps{display:grid;gap:16px;counter-reset:s}
+.step{position:relative;padding:26px 22px 24px;overflow:hidden}
+.step-top{display:flex;align-items:center;justify-content:space-between}
+.step-num{font:600 2.4rem/1 var(--f-mono);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.2px #B5CCC3}
+.step h3{font-size:1.2rem;font-weight:800;margin-top:20px}
+.step p{color:var(--muted);margin-top:8px;font-size:.97rem}
+.step::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--emerald),var(--emerald-2));transform:scaleX(.18);transform-origin:left;transition:transform .5s ease}
+.step:hover::after{transform:scaleX(1)}
+
+/* ---------- REWARDS ---------- */
+.rewards{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.r-grid{display:grid;gap:12px}
+.reward{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:16px;border-radius:var(--r-md);
+  background:linear-gradient(180deg,#fff,#FAFCFB);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.reward:hover{transform:translateY(-2px);border-color:#BFDCD1;box-shadow:var(--shadow-lg)}
+.reward .ico{width:44px;height:44px}
+.reward h3{font-size:.98rem;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+.reward .type{font-size:.8rem;color:var(--muted);margin-top:3px}
+.r-meta{text-align:right}
+.r-value{font:800 1.5rem/1 var(--f-head);letter-spacing:-.03em;color:var(--navy)}
+.r-pts{margin-top:7px;font:600 .78rem/1 var(--f-mono);color:var(--emerald);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.r-pts.na{color:var(--muted);font-weight:500;white-space:normal;max-width:84px;line-height:1.3;justify-content:flex-end}
+.r-pts .i{width:13px;height:13px}
+.note{display:flex;gap:12px;align-items:flex-start;margin-top:22px;padding:16px 18px;border-radius:var(--r-md);background:var(--off);border:1px dashed #C7D8D1;color:var(--muted);font-size:.9rem}
+.note .i{color:var(--emerald);margin-top:1px}
+
+/* ---------- EXPECTATIONS ---------- */
+.expect{background:linear-gradient(180deg,var(--off),#EAF5F0)}
+.ex-grid{display:grid;gap:22px}
+.ex-list{display:grid;gap:12px}
+.ex-item{display:flex;gap:14px;padding:18px;align-items:flex-start}
+.ex-item .ico{background:#FFF;color:var(--navy);box-shadow:inset 0 0 0 1px var(--line)}
+.ex-item h3{font-size:1.02rem;font-weight:700;letter-spacing:-.01em}
+.ex-item p{color:var(--muted);font-size:.93rem;margin-top:4px}
+.ratio{position:relative;overflow:hidden;border-radius:var(--r-xl);padding:28px 24px;color:#fff;
+  background:radial-gradient(70% 60% at 100% 0%,rgba(19,167,124,.28),transparent 70%),linear-gradient(160deg,var(--midnight),var(--navy));
+  box-shadow:var(--shadow-lg);align-self:start}
+.ratio .lbl{font:600 11px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mint);opacity:.85}
+.ratio .big{font:600 clamp(2.1rem,1.6rem + 2vw,2.9rem)/1 var(--f-mono);letter-spacing:-.04em;margin-top:16px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ratio .big span{color:var(--emerald-2)}
+.ratio .tag{display:inline-block;margin-top:14px;font:600 10.5px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:6px 9px;border-radius:6px;background:rgba(221,245,234,.1);color:var(--mint);border:1px solid rgba(221,245,234,.2)}
+.ratio p{margin-top:14px;color:#C9D9E2;font-size:.93rem}
+.ratio ul{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line-dark)}
+.ratio li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line-dark);font-size:.88rem;color:#DCE7ED}
+.ratio li b{font:600 .85rem/1.3 var(--f-mono);color:#fff;white-space:nowrap}
+
+/* ---------- WHY IPSOS ---------- */
+.why-grid{display:grid;gap:14px}
+.why{padding:24px 22px}
+.why h3{font-size:1.12rem;font-weight:800;margin-top:18px}
+.why p{color:var(--muted);margin-top:8px;font-size:.95rem}
+.why-foot{margin-top:22px;font-size:.9rem;color:var(--muted);text-align:center}
+
+/* ---------- FAQ ---------- */
+.faq{background:#fff;border-top:1px solid var(--line)}
+.faq-list{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{margin:0;font:inherit}
+.faq-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:18px;text-align:left;background:none;border:0;cursor:pointer;
+  padding:20px 2px;font:700 1.02rem/1.35 var(--f-head);letter-spacing:-.01em;color:var(--text);min-height:56px}
+.faq-btn:hover{color:var(--emerald)}
+.plus{position:relative;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);flex:none;transition:background-color .2s,border-color .2s,transform .3s}
+.plus::before,.plus::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.8px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%)}
+.plus::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+.faq-btn[aria-expanded="true"] .plus{background:var(--mint);border-color:#BFE3D2;color:var(--emerald)}
+.faq-btn[aria-expanded="true"] .plus::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faq-a{padding:0 48px 22px 2px;color:var(--muted);font-size:.97rem}
+.faq-a p + p{margin-top:10px}
+.faq-a:not([hidden]){animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ---------- FINAL CTA ---------- */
+.final{position:relative;overflow:hidden;color:#fff;text-align:center;padding:92px 0;
+  background:radial-gradient(55% 60% at 50% 0%,rgba(19,167,124,.28),transparent 70%),var(--navy)}
+.final::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(169,193,207,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(169,193,207,.06) 1px,transparent 1px);
+  background-size:44px 44px;-webkit-mask-image:radial-gradient(60% 70% at 50% 40%,#000,transparent 80%);mask-image:radial-gradient(60% 70% at 50% 40%,#000,transparent 80%)}
+.final .container{position:relative}
+.final .eyebrow{color:var(--emerald-2)}
+.final .h2{max-width:18ch;margin-left:auto;margin-right:auto;font-size:clamp(1.8rem,1.1rem + 3vw,3.1rem)}
+.final p.lead{color:#C9D9E2;margin-left:auto;margin-right:auto}
+.keep{text-transform:none}
+.final .btn{margin-top:30px;min-height:64px;font-size:16px}
+
+/* ---------- FOOTER ---------- */
+.footer{background:#05131F;color:var(--muted-dark);padding:52px 0 36px;font-size:.88rem}
+.f-grid{display:grid;gap:28px}
+.footer .brand{color:#fff}
+.footer p{margin-top:12px;max-width:52ch}
+.f-links{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;padding:0;margin:0}
+.f-links a{color:#DCE7ED;text-decoration:none;border-bottom:1px solid rgba(220,231,237,.25);padding-bottom:2px}
+.f-links a:hover{border-color:var(--emerald-2);color:#fff}
+.f-title{font:600 11px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:#7F9BAD;margin-bottom:14px}
+.f-bottom{margin-top:36px;padding-top:22px;border-top:1px solid var(--line-dark);display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;font-size:.8rem;color:#7F9BAD}
+
+/* ---------- STICKY (mobile) ---------- */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(7,27,45,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line-dark);
+  display:flex;align-items:center;gap:12px;transform:translateY(110%);visibility:hidden;transition:transform .35s ease,visibility 0s linear .35s}
+.sticky.show{transform:none;visibility:visible;transition:transform .35s ease,visibility 0s}
+.sticky-txt{flex:1;min-width:0;color:#fff;font:700 .9rem/1.2 var(--f-head)}
+.sticky-txt small{display:block;margin-top:4px;font:500 10.5px/1.2 var(--f-mono);color:var(--muted-dark);letter-spacing:.04em}
+.sticky .btn{min-height:52px;padding:0 20px;font-size:15px;flex:none;background:var(--emerald);color:#fff;box-shadow:0 10px 24px -10px rgba(19,167,124,.8)}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ---------- breakpoints ---------- */
+@media (min-width:390px){
+  :root{--pad:22px}
+  .phone{width:248px}
+}
+@media (min-width:430px){
+  :root{--pad:24px}
+  .pill .long{display:inline}
+  .hero h1{font-size:clamp(2.2rem,1.25rem + 3.5vw,3.85rem)}
+  .phone{width:256px}
+  .f-points{right:2px}
+  .f-ok{left:2px}
+}
+@media (min-width:768px){
+  :root{--pad:32px}
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .brand-tag{display:block}
+  .section{padding:104px 0}
+  .section-head{margin-bottom:48px}
+  .hero-cta{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .hero-cta .btn{width:auto;padding:12px 32px}
+  .cta-wrap .btn{width:auto}
+  .final .btn{width:auto;padding:12px 34px}
+  .trust-card{grid-template-columns:repeat(3,1fr);padding:8px 8px}
+  .trust-item{padding:20px 18px}
+  .trust-item + .trust-item{border-top:0;border-left:1px solid var(--line)}
+  .steps{grid-template-columns:repeat(3,1fr);gap:18px}
+  .r-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+  .reward{grid-template-columns:1fr;align-items:start;padding:22px 20px;gap:0}
+  .reward .ico{margin-bottom:22px}
+  .r-meta{text-align:left;order:-1;margin-bottom:14px;display:none}
+  .reward .r-value-top{display:block}
+  .why-grid{grid-template-columns:repeat(3,1fr);gap:18px}
+  .ex-grid{grid-template-columns:1.25fr .9fr;gap:28px;align-items:start}
+  .ratio{position:sticky;top:24px;padding:34px 30px}
+  .f-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+.r-value-top{display:none}
+.r-bottom{display:none}
+@media (min-width:768px){
+  .r-value-top{display:block;font:800 2.2rem/1 var(--f-head);letter-spacing:-.04em;color:var(--navy);margin-bottom:12px}
+  .reward{display:flex;flex-direction:column}
+  .reward > div:first-of-type{display:flex;flex-direction:column;flex:1}
+  .reward .type{margin-bottom:18px}
+  .r-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+  .r-bottom .r-pts.na{max-width:none;white-space:nowrap}
+  .r-bottom .r-pts{margin-top:0}
+  .r-bottom .lbl{font:500 10.5px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+}
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.12fr .88fr;align-items:center;gap:40px;padding:36px 0 140px}
+  .visual{max-width:380px}
+  .phone{width:270px}
+  .f-points{right:-14px;top:-20px}
+  .f-ok{left:-14px}
+  .step{padding:30px 28px 28px}
+  .steps{position:relative}
+}
+@media (min-width:1200px){
+  .r-grid{grid-template-columns:repeat(5,1fr)}
+}
+@media (min-width:1440px){
+  .container{max-width:1240px}
+  .hero-grid{padding:48px 0 150px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Vai al contenuto</a>
 
-<div class="disclosure-bar">
-  <div class="container">Pubblicità · Link di affiliazione: se ti iscrivi dal mio link ricevo una commissione. A te non costa nulla.</div>
-</div>
+<!-- SVG sprite: icone inline, neutre, nessun logo di terzi -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-user-plus" viewBox="0 0 24 24"><circle cx="9.5" cy="8" r="3.5"/><path d="M3.5 19.5c0-3.2 2.7-5.3 6-5.3s6 2.1 6 5.3"/><path d="M19 8.5v6M16 11.5h6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-survey" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 3.5h6v2.5H9zM8.5 11.5l1.8 1.8 3.2-3.3M8.5 16.5h7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.55 5.2 5.75.84-4.15 4.05.98 5.7L12 16.7l-5.13 2.7.98-5.7L3.7 9.64l5.75-.84z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8C10.6 4.6 6.8 4.4 6.8 6.6 6.8 8 9.6 8 12 8zm0 0c1.4-3.4 5.2-3.6 5.2-1.4C17.2 8 14.4 8 12 8z"/></symbol>
+  <symbol id="i-parcel" viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9M7.8 5.3l8.5 4.5"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H17v3"/><rect x="4" y="8" width="16.5" height="11" rx="2.5"/><path d="M20.5 11.5h-3.2a2 2 0 0 0 0 4h3.2"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.2 8h13.6l-1 12H6.2z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/><path d="M16 5.2a3 3 0 0 1 0 5.6M17.6 14.3c1.8.6 2.9 2.3 2.9 4.7"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.7v.3"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.6 3.7 5.6 3.7 9s-1.3 6.4-3.7 9c-2.4-2.6-3.7-5.6-3.7-9S9.6 5.6 12 3z"/></symbol>
+  <symbol id="i-toggle" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="10" rx="5"/><circle cx="16.5" cy="12" r="2.8"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M8 14h3"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7.5V19l-4 1.5v-8z"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-lock-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6 18.4 18.4"/></symbol>
+</svg>
 
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="logo" href="it.html">Play &amp; Earn Daily</a>
-    <nav class="nav-links">
-      <a href="#come-funziona">Come funziona</a>
-      <a href="#premi">Premi</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <button class="btn btn-primary btn-sm" type="button" data-open-locker>Iscriviti</button>
+<header class="hero on-dark" id="top">
+  <div class="container">
+    <div class="site-header">
+      <a class="brand" href="#top" aria-label="Sondaggi Italia, torna all'inizio">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#087F67"/><stop offset="1" stop-color="#13A77C"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M9 11.5a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-5l-4 3v-3.2a3 3 0 0 1-2-2.8z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="m13 14.6 2 2 4-4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><span class="brand-name">Sondaggi Italia</span><span class="brand-tag">Guadagna con la tua opinione</span></span>
+      </a>
+      <span class="pill"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span class="long">Community&nbsp;</span>Indipendente</span>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><span class="dot" aria-hidden="true"></span>Sondaggi retribuiti · Italia</span>
+        <h1>
+          <span class="line">Rispondi ai sondaggi.</span>
+          <span class="line">Accumula punti.</span>
+          <span class="line"><em>Scegli la ricompensa.</em></span>
+        </h1>
+        <p class="hero-sub">Iscriviti gratis a <strong>Ipsos iSay Italia</strong>, partecipa ai sondaggi disponibili per il tuo profilo e trasforma i punti in buoni Amazon.it, Zalando o PayPal. Premi a partire da 5€.</p>
+        <div class="hero-cta">
+          <a class="btn btn-glow btn-block" id="hero-cta" href="https://trkoffer.net/cl/i/5n79p6" rel="sponsored nofollow" data-track="hero_cta_click">
+            Inizia gratis <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+        <div class="micro">
+          <span class="check"><svg class="i i-sm" aria-hidden="true"><use href="#i-check"/></svg>Registrazione gratuita · Nessun costo per partecipare</span>
+          <span class="adv">#ADV – Contenuto promozionale</span>
+        </div>
+      </div>
+
+      <div class="visual" role="img" aria-label="Illustrazione: un questionario su smartphone e un saldo punti che si avvicina alla soglia di un buono da 5 euro">
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="app-top"><span>Sondaggio</span><span>3 / 5</span></div>
+            <div class="bar"><span style="width:60%"></span></div>
+            <div class="q-card">
+              <div class="q-title">Quanto spesso fai acquisti online?</div>
+              <div class="opt sel"><i></i>Ogni settimana</div>
+              <div class="opt"><i></i>Ogni mese</div>
+              <div class="opt"><i></i>Raramente</div>
+              <div class="q-next">Avanti</div>
+            </div>
+          </div>
+        </div>
+        <div class="float f-points" aria-hidden="true">
+          <div class="lbl">Saldo punti</div>
+          <div class="num">412 <small>/ 556</small></div>
+          <div class="bar"><span style="width:74%"></span></div>
+          <div class="goal"><svg class="i"><use href="#i-gift"/></svg>Buono Amazon.it 5€</div>
+        </div>
+        <div class="float f-ok" aria-hidden="true">
+          <span class="tick"><svg class="i"><use href="#i-check"/></svg></span>Risposta registrata
+        </div>
+        <p class="visual-note" aria-hidden="true">Interfaccia illustrativa · non è uno screenshot ufficiale</p>
+      </div>
+    </div>
   </div>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <span class="badge badge-gold">Sondaggi online · Italia</span>
-        <h1>Dai la tua opinione.<br>Accumula punti.</h1>
-        <p class="lead">Ipsos iSay è il panel di sondaggi online di Ipsos, uno dei più grandi istituti di ricerca al mondo. Ti iscrivi gratis, confermi l'email e ricevi inviti a sondaggi. Ogni sondaggio completato ti dà punti, che puoi convertire in buoni regalo.</p>
-        <div class="cta-row">
-          <button class="btn btn-primary big-cta" type="button" data-open-locker>Iscriviti gratis a Ipsos iSay →</button>
-        </div>
-        <p class="consent-note">Si apre la finestra del network partner con il link di iscrizione. Iscrizione gratuita, circa 2 minuti.</p>
-      </div>
-      <div class="mock" aria-hidden="true">
-        <div class="mock-top"><span class="mono">Domanda 3 di 5</span><span class="mock-pts">+ punti</span></div>
-        <div class="mock-bar"><i></i></div>
-        <p class="mock-q">Quante volte a settimana fai la spesa online?</p>
-        <div class="mock-opt">Mai</div>
-        <div class="mock-opt on">1–2 volte</div>
-        <div class="mock-opt">3 o più volte</div>
-      </div>
-    </div>
-  </section>
+<main id="main">
 
-  <section id="come-funziona" class="section">
+  <!-- 2. TRUST STRIP -->
+  <section class="trust" aria-label="In breve">
     <div class="container">
-      <h2>Come funziona</h2>
-      <p class="section-sub">Tre passaggi. Il primo lo fai adesso, gli altri dal telefono quando vuoi.</p>
-      <div class="grid-3">
-        <div class="card step-card">
-          <div class="step-num mono">01</div>
-          <h3>Tocca il pulsante</h3>
-          <p>Si apre la pagina di iscrizione a Ipsos iSay.</p>
+      <div class="card trust-card">
+        <div class="trust-item">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <div><h3>Iscrizione gratuita</h3><p>Nessun costo per registrarti o per partecipare.</p></div>
         </div>
-        <div class="card step-card">
-          <div class="step-num mono">02</div>
-          <h3>Iscriviti e conferma l'email</h3>
-          <p>Compili il modulo con i tuoi dati e clicchi il link che ti arriva per email. Senza conferma l'account non si attiva.</p>
+        <div class="trust-item">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></span>
+          <div><h3>Punti convertibili in ricompense</h3><p>Buoni regalo, PayPal e carte prepagate dal catalogo.</p></div>
         </div>
-        <div class="card step-card">
-          <div class="step-num mono">03</div>
-          <h3>Rispondi e accumula punti</h3>
-          <p>Ricevi gli inviti ai sondaggi per email o nel tuo account. Ogni sondaggio completato aggiunge punti al saldo.</p>
+        <div class="trust-item">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span>
+          <div><h3>Community indipendente</h3><p>Sondaggi Italia ti spiega come funziona. Non siamo Ipsos.</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="premi" class="section">
-    <div class="container narrow">
-      <h2>I punti e i premi</h2>
-      <p class="section-sub">Niente soldi promessi: punti, con regole scritte da Ipsos.</p>
-      <div class="facts" style="margin-top:0">
-        <div class="card fact"><h3>Punti per sondaggio</h3><p>Ogni invito indica quanti punti vale e quanto dura. Decidi tu se partecipare.</p></div>
-        <div class="card fact"><h3>Buoni e regali</h3><p>Raggiunta la soglia, converti i punti in buoni regalo o premi dal catalogo iSay.</p></div>
-        <div class="card fact"><h3>Gratis, sempre</h3><p>Iscrizione e partecipazione non costano nulla. Puoi cancellarti quando vuoi.</p></div>
-      </div>
-
-      <div class="card note-card honest">
-        <h3>Da sapere prima di iniziare</h3>
-        <ul>
-          <li>Non tutti i sondaggi sono per te: a volte Ipsos cerca un profilo diverso e il sondaggio si chiude dopo poche domande.</li>
-          <li>Il numero di inviti dipende dal tuo profilo: non c'è un guadagno fisso garantito.</li>
-          <li>Valore dei punti, soglie e premi disponibili sono decisi da Ipsos iSay e possono cambiare.</li>
-        </ul>
-      </div>
-
-      <div class="card note-card">
-        <h3>Pronto? Ci vogliono 2 minuti.</h3>
-        <p>Tocca il pulsante, compila il modulo e conferma l'email. Il primo invito arriva nel tuo account.</p>
-        <button class="btn btn-primary big-cta" type="button" data-open-locker>Iscriviti gratis a Ipsos iSay →</button>
-        <p class="consent-note">Toccando il pulsante accetti di aprire la finestra del network partner, che usa cookie di tracciamento per registrare l'iscrizione. Dettagli nella <a href="cookie-it.html">Cookie Policy</a> e nella <a href="privacy-it.html">Privacy Policy</a>.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="section">
-    <div class="container narrow">
-      <h2>Domande frequenti</h2>
-      <div class="faq-item"><h3>Costa qualcosa?</h3><p>No. L'iscrizione a Ipsos iSay è gratuita e lo resta: non ti viene chiesta nessuna carta.</p></div>
-      <div class="faq-item"><h3>Quanto tempo ci vuole?</h3><p>Circa 2 minuti per iscriverti e confermare l'email. Ogni sondaggio indica la sua durata prima di iniziare.</p></div>
-      <div class="faq-item"><h3>Come ricevo i premi?</h3><p>Accumuli punti nel tuo account iSay. Quando raggiungi la soglia minima li converti in buoni regalo o altri premi, secondo le regole e il catalogo di Ipsos iSay.</p></div>
-      <div class="faq-item"><h3>Perché devo confermare l'email?</h3><p>È il passaggio che attiva il tuo account. Se non trovi l'email, controlla nella cartella Spam o Promozioni.</p></div>
-    </div>
-  </section>
-
-  <section class="section">
+  <!-- 3. COME FUNZIONA -->
+  <section class="section" id="come-funziona" aria-labelledby="h-steps">
     <div class="container">
-      <div class="cta-band">
-        <h2>La tua opinione vale punti.</h2>
-        <p class="section-sub">Iscrizione gratuita, 2 minuti, conferma email e sei dentro.</p>
-        <div class="cta-row">
-          <button class="btn btn-primary big-cta" type="button" data-open-locker>Iscriviti gratis a Ipsos iSay →</button>
+      <div class="section-head center reveal">
+        <span class="eyebrow">Come funziona</span>
+        <h2 class="h2" id="h-steps">Inizia in 3 semplici passaggi</h2>
+        <p class="lead">Nessuna app da scaricare per iniziare e nessun costo. Ti servono un indirizzo email e qualche minuto per completare il profilo.</p>
+      </div>
+      <ol class="steps" style="list-style:none;padding:0;margin:0">
+        <li class="card step reveal">
+          <div class="step-top"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-user-plus"/></svg></span><span class="step-num" aria-hidden="true">01</span></div>
+          <h3>Registrati gratuitamente</h3>
+          <p>Crea il tuo account Ipsos iSay con pochi dati di profilo, poi conferma l'indirizzo cliccando il link che ricevi via email.</p>
+        </li>
+        <li class="card step reveal">
+          <div class="step-top"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-survey"/></svg></span><span class="step-num" aria-hidden="true">02</span></div>
+          <h3>Partecipa ai sondaggi</h3>
+          <p>Ricevi inviti ai sondaggi compatibili con il tuo profilo. Rispondi quando hai tempo, solo a quelli che ti interessano.</p>
+        </li>
+        <li class="card step reveal">
+          <div class="step-top"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-gift"/></svg></span><span class="step-num" aria-hidden="true">03</span></div>
+          <h3>Accumula punti e scegli</h3>
+          <p>Ogni sondaggio completato aggiunge punti al tuo saldo. Raggiunta la soglia di un premio, lo riscatti dal catalogo.</p>
+        </li>
+      </ol>
+      <div class="cta-wrap reveal">
+        <a class="btn btn-primary" href="https://trkoffer.net/cl/i/5n79p6" rel="sponsored nofollow" data-track="middle_cta_click">
+          Registrati gratis <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <div class="micro"><span class="check"><svg class="i i-sm" aria-hidden="true"><use href="#i-check"/></svg>Si apre la pagina di registrazione Ipsos iSay</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RICOMPENSE -->
+  <section class="section rewards" id="ricompense" aria-labelledby="h-rewards">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Ricompense reali</span>
+        <h2 class="h2" id="h-rewards">Le tue opinioni. Le tue ricompense.</h2>
+        <p class="lead">Alcuni esempi dal catalogo premi di Ipsos iSay Italia. Il primo riscatto parte da 5€.</p>
+      </div>
+
+      <ul class="r-grid" style="list-style:none;padding:0;margin:0">
+        <li class="reward reveal">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-parcel"/></svg></span>
+          <div>
+            <div class="r-value-top">5€</div>
+            <h3>Buono regalo Amazon.it</h3>
+            <p class="type">Shopping online</p>
+            <div class="r-bottom"><span class="lbl">Soglia</span><span class="r-pts"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>556 punti</span></div>
+          </div>
+          <div class="r-meta"><div class="r-value">5€</div><div class="r-pts"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>556 punti</div></div>
+        </li>
+        <li class="reward reveal">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-wallet"/></svg></span>
+          <div>
+            <div class="r-value-top">10€</div>
+            <h3>PayPal</h3>
+            <p class="type">Accredito sul tuo conto PayPal</p>
+            <div class="r-bottom"><span class="lbl">Soglia</span><span class="r-pts"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>1.139 punti</span></div>
+          </div>
+          <div class="r-meta"><div class="r-value">10€</div><div class="r-pts"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>1.139 punti</div></div>
+        </li>
+        <li class="reward reveal">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-wallet"/></svg></span>
+          <div>
+            <div class="r-value-top">15€</div>
+            <h3>PayPal</h3>
+            <p class="type">Accredito sul tuo conto PayPal</p>
+            <div class="r-bottom"><span class="lbl">Soglia</span><span class="r-pts"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>1.697 punti</span></div>
+          </div>
+          <div class="r-meta"><div class="r-value">15€</div><div class="r-pts"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>1.697 punti</div></div>
+        </li>
+        <li class="reward reveal">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-card"/></svg></span>
+          <div>
+            <div class="r-value-top">10€</div>
+            <h3>Carta prepagata Visa virtuale</h3>
+            <p class="type">Da usare per acquisti online</p>
+            <div class="r-bottom"><span class="lbl">Soglia</span><span class="r-pts na">vedi catalogo</span></div>
+          </div>
+          <div class="r-meta"><div class="r-value">10€</div><div class="r-pts na">punti: vedi catalogo</div></div>
+        </li>
+        <li class="reward reveal">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-bag"/></svg></span>
+          <div>
+            <div class="r-value-top">5€</div>
+            <h3>Buono regalo Zalando</h3>
+            <p class="type">Moda e accessori</p>
+            <div class="r-bottom"><span class="lbl">Soglia</span><span class="r-pts na">vedi catalogo</span></div>
+          </div>
+          <div class="r-meta"><div class="r-value">5€</div><div class="r-pts na">punti: vedi catalogo</div></div>
+        </li>
+      </ul>
+
+      <div class="note reveal">
+        <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+        <p>Valori indicativi rilevati sul catalogo Ipsos iSay Italia. Premi, soglie in punti e disponibilità possono cambiare in qualsiasi momento: fa sempre fede il catalogo aggiornato nel tuo account.</p>
+      </div>
+
+      <div class="cta-wrap reveal">
+        <a class="btn btn-primary" href="https://trkoffer.net/cl/i/5n79p6" rel="sponsored nofollow" data-track="rewards_cta_click">
+          Scopri il catalogo <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <div class="micro"><span class="check"><svg class="i i-sm" aria-hidden="true"><use href="#i-check"/></svg>Registrazione gratuita</span><span class="adv">#ADV – Contenuto promozionale</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ASPETTATIVE REALISTICHE -->
+  <section class="section expect" id="aspettative" aria-labelledby="h-expect">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Trasparenza</span>
+        <h2 class="h2" id="h-expect">Aspettative realistiche. Nessuna promessa.</h2>
+        <p class="lead">Ipsos iSay è un modo per ottenere un piccolo extra nel tempo libero, non una fonte di reddito. Ecco cosa sapere prima di iscriverti.</p>
+      </div>
+      <div class="ex-grid">
+        <div class="ex-list">
+          <div class="card ex-item reveal">
+            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+            <div><h3>Nessun guadagno giornaliero garantito</h3><p>Non esiste una cifra fissa al giorno o al mese. Quanto accumuli dipende dai sondaggi disponibili e da quanti ne completi.</p></div>
+          </div>
+          <div class="card ex-item reveal">
+            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-filter"/></svg></span>
+            <div><h3>Gli inviti dipendono dal profilo</h3><p>Ogni ricerca cerca persone con caratteristiche precise. Profili diversi ricevono numeri di inviti diversi, e il numero può variare nel tempo.</p></div>
+          </div>
+          <div class="card ex-item reveal">
+            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></span>
+            <div><h3>Non sempre vieni selezionato</h3><p>Le prime domande servono a capire se rientri nel campione richiesto. Se non rientri, il sondaggio si chiude: succede a tutti ed è normale.</p></div>
+          </div>
+          <div class="card ex-item reveal">
+            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-lock-coin"/></svg></span>
+            <div><h3>I punti non sono denaro prelevabile</h3><p>I punti si convertono solo nei premi presenti nel catalogo, una volta raggiunta la soglia richiesta.</p></div>
+          </div>
+        </div>
+
+        <aside class="ratio reveal" aria-labelledby="h-ratio">
+          <div class="lbl" id="h-ratio">Rapporto orientativo</div>
+          <div class="big">100 punti <span>≈ 1€</span></div>
+          <span class="tag">Solo indicativo · non garantito</span>
+          <p>Serve a farti un'idea, non è una conversione fissa. Il valore effettivo dipende dal premio che scegli e dal catalogo del momento.</p>
+          <ul>
+            <li>Buono Amazon.it 5€ <b>556 punti</b></li>
+            <li>PayPal 10€ <b>1.139 punti</b></li>
+            <li>PayPal 15€ <b>1.697 punti</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PERCHÉ IPSOS iSay -->
+  <section class="section" id="perche-ipsos" aria-labelledby="h-why">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Il panel</span>
+        <h2 class="h2" id="h-why">Perché Ipsos <span class="keep">iSay</span></h2>
+        <p class="lead">Dietro i sondaggi c'è un vero istituto di ricerca: le tue risposte servono ad aziende e organizzazioni per capire opinioni e abitudini delle persone.</p>
+      </div>
+      <div class="why-grid">
+        <article class="card why reveal">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg></span>
+          <h3>Istituto internazionale di ricerca</h3>
+          <p>Ipsos è un istituto di ricerche di mercato attivo a livello internazionale. iSay è il suo panel online, dove le persone partecipano ai sondaggi.</p>
+        </article>
+        <article class="card why reveal">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-toggle"/></svg></span>
+          <h3>Partecipazione volontaria</h3>
+          <p>Decidi tu a quali inviti rispondere e quando farlo. Non ci sono obblighi di frequenza e puoi smettere quando vuoi.</p>
+        </article>
+        <article class="card why reveal">
+          <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></span>
+          <h3>Sistema a punti</h3>
+          <p>I punti dei sondaggi completati si sommano nel tuo account. Quando raggiungi la soglia di un premio, puoi riscattarlo dal catalogo.</p>
+        </article>
+      </div>
+      <p class="why-foot reveal">Prima di iscriverti, leggi l'informativa privacy e i termini di partecipazione sul sito ufficiale di Ipsos iSay.</p>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="section faq" id="faq" aria-labelledby="h-faq">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Domande frequenti</span>
+        <h2 class="h2" id="h-faq">Tutto quello che vuoi sapere</h2>
+      </div>
+      <div class="faq-list" data-faq>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-1" id="faq-b1">L'iscrizione a Ipsos iSay è gratuita?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-1" role="region" aria-labelledby="faq-b1" hidden><p>Sì. Registrarsi e partecipare ai sondaggi non costa nulla. Se qualcuno ti chiede un pagamento per "sbloccare" sondaggi o premi, non ha niente a che fare con Ipsos iSay.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-2" id="faq-b2">Come funziona la registrazione?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-2" role="region" aria-labelledby="faq-b2" hidden><p>Clicca uno dei pulsanti di questa pagina: si apre il modulo di iscrizione di Ipsos iSay. Inserisci email e alcuni dati di profilo, accetta i termini e conferma l'indirizzo email. Verifica sul modulo i requisiti di partecipazione richiesti.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-3" id="faq-b3">Devo confermare la mia email?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-3" role="region" aria-labelledby="faq-b3" hidden><p>Sì, è un passaggio necessario per attivare l'account. Se non trovi il messaggio, controlla anche le cartelle Spam, Promozioni o Aggiornamenti.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-4" id="faq-b4">Come si guadagnano i punti?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-4" role="region" aria-labelledby="faq-b4" hidden><p>Completando i sondaggi a cui vieni invitato. Compilare con cura il tuo profilo aiuta a ricevere inviti più adatti a te. I punti accumulati restano nel tuo account finché non li riscatti.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-5" id="faq-b5">Quanto valgono i punti?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-5" role="region" aria-labelledby="faq-b5" hidden><p>Come riferimento puoi considerare circa 110 punti ≈ 1€, ma non è una conversione fissa: dipende dal premio. Per esempio, un buono Amazon.it da 5€ richiede 556 punti e un accredito PayPal da 10€ richiede 1.139 punti. Il catalogo può cambiare.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-6" id="faq-b6">Posso ricevere PayPal?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-6" role="region" aria-labelledby="faq-b6" hidden><p>Sì, nel catalogo sono presenti premi PayPal, per esempio da 10€ (1.139 punti) e da 15€ (1.697 punti). Ti serve un conto PayPal attivo. Disponibilità e soglie possono variare.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-7" id="faq-b7">Posso ricevere buoni Amazon?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-7" role="region" aria-labelledby="faq-b7" hidden><p>Sì, il catalogo include buoni regalo Amazon.it, a partire da 5€ per 556 punti. Oltre ad Amazon trovi anche altre opzioni, come buoni Zalando e una carta prepagata Visa virtuale.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-8" id="faq-b8">Quanti sondaggi riceverò?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-8" role="region" aria-labelledby="faq-b8" hidden><p>Non c'è un numero fisso. Dipende dal tuo profilo e dalle ricerche attive in quel momento: alcune settimane potresti ricevere più inviti, altre meno.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-9" id="faq-b9">Perché a volte non vengo selezionato?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-9" role="region" aria-labelledby="faq-b9" hidden><p>Ogni ricerca cerca un gruppo preciso di persone (per età, zona, abitudini) e un certo numero di risposte. Se il tuo profilo non corrisponde, o il gruppo è già completo, il sondaggio si chiude. Non dipende da qualcosa che hai sbagliato.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-10" id="faq-b10">Posso considerarlo un lavoro?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-10" role="region" aria-labelledby="faq-b10" hidden><p>No. Partecipare ai sondaggi non è un lavoro e non sostituisce uno stipendio o un reddito. È un'attività volontaria che può darti un piccolo extra sotto forma di buoni e premi.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-11" id="faq-b11">Quanto tempo devo dedicare?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-11" role="region" aria-labelledby="faq-b11" hidden><p>Quanto vuoi tu. Non ci sono orari né minimi da rispettare. La durata stimata di un sondaggio è di solito indicata prima di iniziare, così puoi scegliere quelli adatti al tempo che hai.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q"><button class="faq-btn" aria-expanded="false" aria-controls="faq-12" id="faq-b12">Questa è la pagina ufficiale di Ipsos?<span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-12" role="region" aria-labelledby="faq-b12" hidden><p>No. Questa pagina è un progetto indipendente di Sondaggi Italia. Non è il sito ufficiale di Ipsos e non rappresenta direttamente l'azienda. La registrazione avviene sempre sul sito di Ipsos iSay.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CTA FINALE -->
+  <section class="final on-dark" id="iscriviti" aria-labelledby="h-final">
+    <div class="container">
+      <span class="eyebrow reveal">Iscrizione gratuita</span>
+      <h2 class="h2 reveal" id="h-final">La tua opinione merita di essere ascoltata</h2>
+      <p class="lead reveal">Registrati su Ipsos iSay, conferma la tua email e inizia a partecipare ai sondaggi disponibili per il tuo profilo.</p>
+      <div class="reveal">
+        <a class="btn btn-glow" href="https://trkoffer.net/cl/i/5n79p6" rel="sponsored nofollow" data-track="final_cta_click">
+          Registrati gratis su Ipsos <span class="keep">iSay</span> <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <div class="micro" style="justify-content:center">
+          <span>Nessun costo di iscrizione. Nessun guadagno garantito.</span>
+          <span class="adv">#ADV – Contenuto promozionale</span>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
+<!-- 9. FOOTER -->
+<footer class="footer on-dark">
   <div class="container">
-    <p>Pubblicità: questa pagina contiene link di affiliazione. Play &amp; Earn Daily è un progetto indipendente, non affiliato a Ipsos né a Ipsos iSay. Marchi e nomi appartengono ai rispettivi proprietari.</p>
-    <p>Condizioni, punti e premi sono stabiliti da Ipsos iSay e possono cambiare senza preavviso: fanno fede le regole mostrate sul sito di Ipsos iSay al momento dell'iscrizione.</p>
-    <p><a href="privacy-it.html">Privacy Policy</a> · <a href="cookie-it.html">Cookie Policy</a> · <a href="it.html">Altre offerte</a></p>
+    <div class="f-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Sondaggi Italia, torna all'inizio">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M9 11.5a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-5l-4 3v-3.2a3 3 0 0 1-2-2.8z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="m13 14.6 2 2 4-4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="brand-name">Sondaggi Italia</span>
+        </a>
+        <p>Questa pagina è un progetto indipendente di Sondaggi Italia. Non è il sito ufficiale di Ipsos e non rappresenta direttamente l'azienda.</p>
+        <p><span class="adv">#ADV – Contenuto promozionale</span></p>
+      </div>
+      <div>
+        <div class="f-title">Link utili</div>
+        <ul class="f-links">
+          <!-- Sostituisci i placeholder con i link reali -->
+          <li><a href="privacy-it.html">Privacy policy</a></li>
+          <li><a href="cookie-it.html">Cookie policy</a></li>
+          <li><a href="https://www.facebook.com/groups/1620258236455101/" rel="noopener">Gruppo Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-title">Nota sui premi</div>
+        <p style="margin-top:0">Nessun guadagno è garantito. Inviti, punti e premi dipendono dal profilo e dalla disponibilità dei sondaggi. Catalogo e soglie possono cambiare. Partecipare ai sondaggi non è un'attività lavorativa.</p>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="y">2026</span> Sondaggi Italia · Guadagna con la tua opinione</span>
+      <span>Ipsos e iSay sono marchi dei rispettivi titolari.</span>
+    </div>
   </div>
 </footer>
 
+<!-- Sticky CTA: solo mobile, non copre contenuti (padding-bottom sul body) -->
+<div class="sticky" id="sticky" aria-label="Iscrizione rapida">
+  <div class="sticky-txt">Ipsos iSay Italia<small>Iscrizione gratuita · #ADV</small></div>
+  <a class="btn" href="https://trkoffer.net/cl/i/5n79p6" rel="sponsored nofollow" data-track="sticky_cta_click">Inizia gratis</a>
+</div>
+
 <script>
-// The partner window (and its tracking cookies) loads only after an explicit click.
-document.querySelectorAll('[data-open-locker]').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    window.open('https://trkoffer.net/cl/i/5n79p6', '_blank', 'noopener');
+(function(){
+  var d=document, root=d.documentElement;
+  root.classList.add('js');
+  var y=d.getElementById('y'); if(y) y.textContent=new Date().getFullYear();
+
+  /* Tracking predisposto: nessun tracker attivo.
+     Se in futuro aggiungi un tag manager, gli eventi finiscono in window.dataLayer. */
+  function track(name, extra){
+    var payload={event:name};
+    if(extra) for(var k in extra) payload[k]=extra[k];
+    if(Array.isArray(window.dataLayer)) window.dataLayer.push(payload);
+    try{ d.dispatchEvent(new CustomEvent('si:track',{detail:payload})); }catch(e){}
+  }
+  d.addEventListener('click',function(e){
+    var el=e.target.closest('[data-track]');
+    if(el && el.getAttribute('data-track')!=='faq_open') track(el.getAttribute('data-track'));
   });
-});
+
+  /* FAQ accordion accessibile */
+  var btns=[].slice.call(d.querySelectorAll('.faq-btn'));
+  btns.forEach(function(b,i){
+    b.setAttribute('data-track','faq_open');
+    b.addEventListener('click',function(){
+      var open=b.getAttribute('aria-expanded')==='true';
+      var panel=d.getElementById(b.getAttribute('aria-controls'));
+      b.setAttribute('aria-expanded',String(!open));
+      panel.hidden=open;
+      if(!open) track('faq_open',{faq_index:i+1,faq_question:b.textContent.trim()});
+    });
+    b.addEventListener('keydown',function(e){
+      var t=null;
+      if(e.key==='ArrowDown') t=btns[(i+1)%btns.length];
+      else if(e.key==='ArrowUp') t=btns[(i-1+btns.length)%btns.length];
+      else if(e.key==='Home') t=btns[0];
+      else if(e.key==='End') t=btns[btns.length-1];
+      if(t){e.preventDefault();t.focus();}
+    });
+  });
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Reveal leggero */
+  var rev=d.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    rev.forEach(function(el){io.observe(el);});
+  } else { rev.forEach(function(el){el.classList.add('in');}); }
+
+  /* Sticky CTA: visibile solo dopo il CTA hero e nascosta vicino al CTA finale */
+  var sticky=d.getElementById('sticky'), hero=d.getElementById('hero-cta'), fin=d.getElementById('iscriviti');
+  if(sticky && hero && fin && 'IntersectionObserver' in window){
+    var heroOut=false, finIn=false;
+    function upd(){ sticky.classList.toggle('show', heroOut && !finIn); }
+    new IntersectionObserver(function(e){ heroOut=!e[0].isIntersecting && e[0].boundingClientRect.top<0; upd(); }).observe(hero);
+    new IntersectionObserver(function(e){ finIn=e[0].isIntersecting || e[0].boundingClientRect.top<0; upd(); },{threshold:.15}).observe(fin);
+  }
+})();
 </script>
 </body>
 </html>
