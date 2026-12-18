@@ -1,0 +1,30 @@
+/* Play & Earn Daily — shared styles for trust pages (disclosure, how-we-test, about) */
+:root{--paper:#FBF8F4;--paper-2:#F3ECE4;--ink:#1D1A17;--ink-2:#4A433D;--muted:#786C62;--copper:#A6542B;--copper-d:#86411F;--line:#E4D9CD;--todo:#FFE45C;
+--f:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--f-serif:ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--f)}
+a{color:var(--copper-d);text-underline-offset:3px}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.adbar{background:var(--ink);color:#F5EFE8;font-size:13.5px;line-height:1.45;padding:9px 0}
+.adbar .wrap{display:flex;gap:10px;align-items:flex-start}
+.adbar b{background:var(--copper);color:#fff;border-radius:4px;padding:1px 7px;font-size:12px;letter-spacing:.04em;flex:none;margin-top:1px}
+.adbar a{color:#F5EFE8}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none}
+.brand span{color:var(--copper)}
+header.site nav a{font-size:14px;color:var(--muted);margin-left:14px;text-decoration:none}
+main{padding:30px 0 10px}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+h1{font-family:var(--f-serif);font-size:clamp(30px,7vw,40px);line-height:1.1;letter-spacing:-.015em;margin:0 0 12px}
+h2{font-family:var(--f-serif);font-size:24px;line-height:1.25;margin:36px 0 10px}
+p,li{color:var(--ink-2)}
+.lede{font-size:18.5px}
+.meta{font-size:14px;color:var(--muted)}
+.box{background:#fff;border:1px solid var(--line);border-left:4px solid var(--copper);border-radius:0 12px 12px 0;padding:14px 16px;margin:16px 0}
+.todo{background:var(--todo);color:#3A2E00;font-weight:600;border-radius:4px;padding:0 4px;font-size:.92em}
+.avatar{width:96px;height:96px;border-radius:50%;background:var(--paper-2);border:1px dashed #CDBBA8;display:grid;place-items:center;text-align:center;font-size:12px;padding:8px;margin:0 0 14px}
+footer.site{margin-top:56px;border-top:1px solid var(--line);background:var(--paper-2);padding:26px 0 40px;font-size:14px;color:var(--ink-2)}
+footer.site p{margin:0 0 10px}
+footer.site nav a{margin-right:14px}

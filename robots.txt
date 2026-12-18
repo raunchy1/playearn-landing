@@ -1,0 +1,20 @@
+# Play & Earn Daily — playearn.websardegna.xyz
+# Search and AI-search crawlers are explicitly welcome.
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://playearn.websardegna.xyz/sitemap.xml
